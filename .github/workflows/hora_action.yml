@@ -1,0 +1,12 @@
+name : Git de prueba
+
+on:
+  push:
+  
+jobs:
+  mostrar_mensaje:
+    runs-on: ubuntu-latest
+    steps:
+    - name : muestra mensaje
+      run : 
+        echo $(date)
