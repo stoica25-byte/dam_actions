@@ -1,0 +1,12 @@
+name : version de java
+
+on:
+  push:
+  
+jobs:
+  mostrar_java:
+    runs-on: ubuntu-latest
+    steps:
+    - name : muestra mensaje
+      run : 
+        echo $(java --version)
